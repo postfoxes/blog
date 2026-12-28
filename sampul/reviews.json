@@ -1,0 +1,27 @@
+{
+ "format": "sampul-blog",
+ "version": 1,
+ "posts": [
+  {
+   "id": "cc2af522-53b8-47d2-8b64-ab336eb2196c",
+   "titleId": "anilist-manga:107279",
+   "kind": "manga",
+   "title": "Aoashi",
+   "sub": "アオアシ",
+   "creators": "Yuugo Kobayashi, Naohiko Ueno",
+   "meta": "Manga · 2015 · 40 volume",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx107279-R2vxyPQRqV0X.jpg",
+   "link": "https://anilist.co/manga/107279",
+   "rating": 92,
+   "liked": true,
+   "repeat": false,
+   "status": "completed",
+   "finishedOn": "2026-12-28",
+   "review": "Manga ini dibuat oleh dan untuk mereka yang mencintai sepak bola. Perkembangan Ashi sangat jelas dan menarik diikuti. Karakter lain juga banyak yang memiliki cerita yang kuat dan hampir semua karakter berfungsi untuk menjelaskan taktik permainan.\n\nMeskipun begitu, manga ini tetap membutuhkan anime untuk menjelaskan bagian taktisnya karena sering kali situasi di lapangan tidak tergambarkan dengan baik. Tiba-tiba lawan Barcelona di babak awal turnamen internasional yang juga tiba-tiba diberitahukan juga bisa dinilai sebagai upaya penulis untuk menghentikan cerita lebih dini untuk entah apa alasannya.",
+   "spoiler": true,
+   "slug": "aoashi-cc2af522",
+   "publishedAt": "2026-12-28T09:40:55.142Z",
+   "updatedAt": "2026-12-28T09:40:55.142Z"
+  }
+ ]
+}
