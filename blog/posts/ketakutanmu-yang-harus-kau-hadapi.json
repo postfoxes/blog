@@ -1,0 +1,29 @@
+{
+ "format": "blog-post",
+ "version": 1,
+ "id": "edc560cf-d911-4d19-b389-5f6e6aec9b89",
+ "slug": "ketakutanmu-yang-harus-kau-hadapi",
+ "title": "Ketakutanmu yang harus kau hadapi",
+ "subtitle": null,
+ "cover": null,
+ "titles": [],
+ "spoiler": false,
+ "body": [
+  {
+   "type": "playlist",
+   "title": "Fear, Young, Crisis",
+   "link": "https://open.spotify.com/playlist/2Q3rEht9Fxn1FMrxgc6SoC?si=f7da897d08e144fd",
+   "note": null,
+   "cover": null,
+   "tracks": [
+    "Bismillah - Basboi, Kamga",
+    "Polusi Cahaya - Lomba Sihir",
+    "Jalan Tikus - Lomba Sihir",
+    "Ini Abadi - Perunggu",
+    "Bekerja - Jirapah"
+   ]
+  }
+ ],
+ "publishedAt": "2026-12-28T23:11:11.947Z",
+ "updatedAt": "2026-12-28T23:11:11.947Z"
+}
