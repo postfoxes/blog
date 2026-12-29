@@ -3,6 +3,27 @@
  "version": 2,
  "posts": [
   {
+   "id": "61e16848-65a3-44f4-9f09-855643cd78e6",
+   "titleId": "tmdb-movie:1261333",
+   "kind": "film",
+   "title": "Samsara",
+   "sub": null,
+   "meta": "FILM · 2024",
+   "cover": "https://image.tmdb.org/t/p/w780/d14SB0YZjjPPbmhwPNwkAW1vHQQ.jpg",
+   "link": "https://www.themoviedb.org/movie/1261333",
+   "rating": 91,
+   "liked": true,
+   "rewatch": false,
+   "watchMode": null,
+   "status": "completed",
+   "watchedOn": "2026-12-29",
+   "review": "Tak perlu bicara, hanya raut wajah dan komposisi citra, tapi semua rasa dan ceritanya tersampaikan.",
+   "spoiler": false,
+   "slug": "samsara-61e16848",
+   "publishedAt": "2026-12-29T15:38:32.334Z",
+   "updatedAt": "2026-12-29T15:38:32.334Z"
+  },
+  {
    "id": "908e7d60-b55e-462e-8718-9acb895b75b1",
    "titleId": "anilist:189123",
    "kind": "anime",
