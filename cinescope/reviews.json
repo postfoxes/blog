@@ -3,6 +3,27 @@
  "version": 2,
  "posts": [
   {
+   "id": "bb98b7cb-7e84-4d3b-8616-9a46520edd39",
+   "titleId": "anilist:213457",
+   "kind": "anime",
+   "title": "Fool Night",
+   "sub": null,
+   "meta": "2026 · ONA · 12 EPS",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213457-gN5p1GZjK3zi.jpg",
+   "link": "https://anilist.co/anime/213457",
+   "rating": 90,
+   "liked": true,
+   "rewatch": false,
+   "watchMode": null,
+   "status": "completed",
+   "watchedOn": "2026-12-31",
+   "review": "Siapa yang salah dan benar di dunia yang telah hancur? Serial ini tidak terburu-buru untuk langsung beralih ke aksi laga. Serial ini dengan sabar menceritakan situasi terjadi dengan segala perdebatan moralnya. Jadi, apakah tidak apa-apa jika kita mengorbankan seseorang, atau bahkan membiarkan seseorang mengorbankan dirinya sendiri, demi keberlangsungan hidup umat manusia?",
+   "spoiler": false,
+   "slug": "fool-night-bb98b7cb",
+   "publishedAt": "2026-12-31T09:58:38.323Z",
+   "updatedAt": "2026-12-31T09:58:38.323Z"
+  },
+  {
    "id": "61e16848-65a3-44f4-9f09-855643cd78e6",
    "titleId": "tmdb-movie:1261333",
    "kind": "film",
