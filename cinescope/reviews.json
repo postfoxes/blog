@@ -3,6 +3,27 @@
  "version": 2,
  "posts": [
   {
+   "id": "c0b68b37-24a9-4713-964c-fd43e236668e",
+   "titleId": "anilist:202955",
+   "kind": "anime",
+   "title": "Prism Rondo",
+   "sub": "Love Through A Prism",
+   "meta": "2026 · ONA · 20 EPS",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202955-9ESiLpN9AynZ.jpg",
+   "link": "https://anilist.co/anime/202955",
+   "rating": 85,
+   "liked": true,
+   "rewatch": false,
+   "watchMode": null,
+   "status": "completed",
+   "watchedOn": "2027-01-02",
+   "review": "Penggambaran suasana kota London dan Yokohama-nya membuat saya ingin hidup di sana. Meskipun banyak trope yang sering digunakan di cerita romansa pada umumnya, tapi perjalanan cinta Kit dan Lily tetap terasa manis.",
+   "spoiler": false,
+   "slug": "prism-rondo-c0b68b37",
+   "publishedAt": "2027-01-02T07:00:01.394Z",
+   "updatedAt": "2027-01-02T07:00:01.394Z"
+  },
+  {
    "id": "bb98b7cb-7e84-4d3b-8616-9a46520edd39",
    "titleId": "anilist:213457",
    "kind": "anime",
